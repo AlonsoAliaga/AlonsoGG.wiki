@@ -27,7 +27,7 @@ Commands:                //This is JUST an example of the section.
 
 ### 3) Using our commands
 To allow players to get rewards for GG, we will use `settimer` subcommand. ([Info here](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Commands#alonsogg-settimer-player-time-in-ticks-typedefault-removetypedefault-outputtrue-notifyfalse))\
-`/alonsogg settimer <player> <time-in-ticks> [type=default] [removetype=DEFAULT] [output=true] [notify=false]`\
+`/alonsogg settimer <player> <time-in-ticks> [type=default] [removetype=DEFAULT] [output=true] [notify=false]`
 * **\<player>** is the name of the player (we will use the player placeholder from Step 1).\
 * **\<time-in-ticks>** is the time in ticks the player has to type GG.\
 * **[type=default]** is the identifier of the reward type from config `Options.GG.Types`. ("default" is used if not specified)\
