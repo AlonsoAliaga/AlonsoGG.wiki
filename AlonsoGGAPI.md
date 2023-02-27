@@ -4,15 +4,20 @@ AlonsoGGAPI can be used to make some checks and modify player data easily.
 ## Available methods
 ### `boolean isLoaded(UUID uuid)`
 + Returns if player is loaded.
+### `List<String> getRewardTypes()`
++ Return the list with identifiers of available rewards.
+### `@Nullable RewardData getRewardType(String identifier)`
++ Return RewardData linked to the provided identifier.\
+:warning: Use it **ONLY** if you know what you are doing.
 ### `int getRealAutoGGStatus(Player player)`
-+ Returns player AutoGG status from cache. Returns 0 if player is not loaded.
-+ Returned value can be 0 = not set, 1 = enabled or 2 = disabled.
++ Returns player AutoGG status from cache. Returns 0 if player is not loaded.\
+Returned value can be 0 = not set, 1 = enabled or 2 = disabled.
 ### `boolean setRealAutoGGStatus(Player player, int status)`
-+ Sets player AutoGG status. Returns false if player is not loaded.
-+ status value can be 0 = not set, 1 = enabled or 2 = disabled.
++ Sets player AutoGG status. Returns false if player is not loaded.\
+`status` value can be 0 = not set, 1 = enabled or 2 = disabled.
 ### `boolean getFinalAutoGGStatus(Player player)`
-+ Returns player AutoGG final status. Returns default auto gg value if player is not loaded.
-+ This is different of [getRealAutoGGStatus](https://github.com/AlonsoAliaga/AlonsoGG/wiki/AlonsoGGAPI#boolean-getfinalautoggstatusplayer-player). This returns default value if player hasn't set one.
++ Returns player AutoGG final status. Returns default auto gg value if player is not loaded.\
+This is different of [getRealAutoGGStatus](https://github.com/AlonsoAliaga/AlonsoGG/wiki/AlonsoGGAPI#boolean-getfinalautoggstatusplayer-player). This returns default value if player hasn't set one.
 ### `boolean hasAutoGGPermission(Player player)`
 + Returns if player has permission to use AutoGG.
 ### `boolean addPendingGG(Player player, long timeInTicks, String type, RemoveType removeType)`
