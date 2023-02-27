@@ -1,6 +1,6 @@
 # Setup for minigames
-If the minigame you want is not listed in [**supported plugins**](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Supported-plugins) you can still,\
-use the plugin ONLY IF the plugin you want run commands as console when game ends.\
+If the minigame you want is not listed in [**supported plugins**](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Supported-plugins) you can still use the\
+plugin ONLY IF the plugin you want run commands as console when game ends.\
 \
 If you are sure your minigame/plugin can run console commands **FOR EACH PLAYER** follow steps below:
 ## Using commands in minigames
