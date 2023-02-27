@@ -12,3 +12,4 @@
 + [bStats](https://bstats.org/plugin/bukkit/AlonsoGG/17816)
 ## Developer API
 + [AlonsoGGAPI](https://github.com/AlonsoAliaga/AlonsoGG/wiki/AlonsoGGAPI)
++ [Hooking with AlonsoGG](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Hooking-with-AlonsoGG)
