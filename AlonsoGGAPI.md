@@ -20,6 +20,9 @@ Returned value can be 0 = not set, 1 = enabled or 2 = disabled.
 This is different of [getRealAutoGGStatus](https://github.com/AlonsoAliaga/AlonsoGG/wiki/AlonsoGGAPI#boolean-getfinalautoggstatusplayer-player). This returns default value if player hasn't set one.
 ### `boolean hasAutoGGPermission(Player player)`
 + Returns if player has permission to use AutoGG.
+### `boolean addPendingGG(Player player, long timeInTicks, String type, RemoveType removeType, boolean notify)`
+:warning: This method is the one developers should use to [hook with AlonsoGG](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Hooking-with-AlonsoGG).
++ Allow player to use GG to receive rewards. Returns false if player is offline or null, invalid type or time is negative.
 ### `boolean addPendingGG(Player player, long timeInTicks, String type, RemoveType removeType)`
 :warning: This method is the one developers should use to [hook with AlonsoGG](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Hooking-with-AlonsoGG).
 + Allow player to use GG to receive rewards. Returns false if player is offline or null, invalid type or time is negative.
@@ -29,6 +32,9 @@ This is different of [getRealAutoGGStatus](https://github.com/AlonsoAliaga/Alons
 ### `boolean addPendingGG(Player player, long timeInTicks)`
 :warning: This method is the one developers should use to [hook with AlonsoGG](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Hooking-with-AlonsoGG).
 + Allow player to use GG to receive rewards. Returns false if player is offline or null or "default" type doesnt exist.
+### `List<Player> addPendingGG(List<Player> players, long timeInTicks, String type, RemoveType removeType, boolean notify)`
+:warning: This method is the one developers should use to [hook with AlonsoGG](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Hooking-with-AlonsoGG).
++ Allow players to use GG to receive rewards. Returns list of players that succeeded.
 ### `List<Player> addPendingGG(List<Player> players, long timeInTicks, String type, RemoveType removeType)`
 :warning: This method is the one developers should use to [hook with AlonsoGG](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Hooking-with-AlonsoGG).
 + Allow players to use GG to receive rewards. Returns list of players that succeeded.
