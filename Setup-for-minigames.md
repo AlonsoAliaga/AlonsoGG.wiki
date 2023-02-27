@@ -28,14 +28,14 @@ Commands:                //This is JUST an example of the section.
 ### 3) Using our commands
 To allow players to get rewards for GG, we will use `settimer` subcommand. ([Info here](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Commands#alonsogg-settimer-player-time-in-ticks-typedefault-removetypedefault-outputtrue-notifyfalse))\
 `/alonsogg settimer <player> <time-in-ticks> [type=default] [removetype=DEFAULT] [output=true] [notify=false]`
-* **\<player>** is the name of the player (we will use the player placeholder from Step 1).\
-* **\<time-in-ticks>** is the time in ticks the player has to type GG.\
-* **[type=default]** is the identifier of the reward type from config `Options.GG.Types`. ("default" is used if not specified)\
-* **[removetype=DEFAULT]** is the remove type. This is used to remove the player automatically. Available: DEFAULT, WORLD_CHANGE\
+* **\<player>** is the name of the player (we will use the player placeholder from Step 1).
+* **\<time-in-ticks>** is the time in ticks the player has to type GG.
+* **[type=default]** is the identifier of the reward type from config `Options.GG.Types`. ("default" is used if not specified)
+* **[removetype=DEFAULT]** is the remove type. This is used to remove the player automatically. Available: DEFAULT, WORLD_CHANGE
   * DEFAULT = Player is removed when time expires or when types GG.
   * WORLD_CHANGE = Player is removed when player changes world or when types GG. (Useful for minigames with lobby world)
-* **[output=true]** is the option to decide if there should be a response when using the command. Set to false to prevent spam in console.\
-* **[notify=false]** is the option to decide if "Notification" commands should be run to notify the player to use GG. (Default: false)\
+* **[output=true]** is the option to decide if there should be a response when using the command. Set to false to prevent spam in console.
+* **[notify=false]** is the option to decide if "Notification" commands should be run to notify the player to use GG. (Default: false)
 
 
 In this example we will allow players to get rewards for typing gg for 5 seconds with "default" type from config.\
