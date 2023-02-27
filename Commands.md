@@ -25,6 +25,12 @@ There main command is: **/alonsogg**\
 **Description:** Stop all players from being rewarded the next time they type 'gg'.\
 **Permission:** alonsogg.admin.
 
+### /alonsolevels toggleautogg \<player> [output=true] [notify=true]
+💠output = Should success message be sent to console/player using the command? By default enabled.\
+💠notify = Should 'Notification' commands be run so player know he can type 'gg'? By default disabled.\
+**Description:** Toggle autogg for player.\
+**Permission:** alonsogg.admin.
+
 ### /alonsogg reload
 **Description:** Reload messages and some checks. **(Restart recommended)**\
 **Permission:** alonsogg.admin
