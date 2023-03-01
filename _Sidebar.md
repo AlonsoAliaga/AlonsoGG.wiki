@@ -6,6 +6,7 @@
 + [Supported plugins](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Supported-plugins)
 + [Setup for minigames](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Setup-for-minigames)
 + [Leaderboards](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Leaderboards)
++ [Command modifiers](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Command-modifiers)
 ## Features
 + [Features list](https://www.spigotmc.org/resources/X/)
 ## Plugin stats
