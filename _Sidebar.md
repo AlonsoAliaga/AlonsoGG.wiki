@@ -1,5 +1,5 @@
 + [Home](https://github.com/AlonsoAliaga/AlonsoGG/wiki)
-+ [SpigotMC](https://www.spigotmc.org/resources/X/)
+- [SpigotMC](https://alonsoaliaga.com/AlonsoGG)
 ## Getting started
 + [Commands](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Commands)
 + [Placeholders](https://github.com/AlonsoAliaga/AlonsoGG/wiki/Placeholders)
