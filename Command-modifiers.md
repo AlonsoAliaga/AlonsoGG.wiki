@@ -90,18 +90,30 @@ You can add many effects adding `|` and repeating the format. To modify power an
 you can add `power=AMOUNT` and `delay=AMOUNT`\
 Effect types can be grabbed from [this site](https://alonsoaliaga.com/fireworkeffects). Some may be different in other versions.\
 **Example:** `[FIREWORK]CREEPER:GREEN:RED:true:true|STAR:YELLOW:RED:true:true|power=1|delay=5`
-### [JSON]
+### [JSON] (🔰 Requires [AlonsoLib](https://alonsoaliaga.com/AlonsoLib) since 0.3-BETA)
 - Send json message to the player. Format: `[JSON]theJSONmessage`\
 You can create the json message using [this generator](https://minecraft.tools/en/json_text.php?json=<font%20color%3D"%23ffaa00"><strong>MAKE%20YOUR%20JSON%20MESSAGE%20HERE!<%2Fstrong><%2Ffont><br%20%2F><span%20style%3D"color%3A%23FFFF55"><strong>BY%20ALONSOALIAGA<%2Fstrong><%2Fspan>).\
 **Example:** `[JSON]{"text":"Made by AlonsoAliaga!","bold":true,"color":"dark_purple"}`
-### [JSON_BROADCAST]
+### [JSON_BROADCAST] (🔰 Requires [AlonsoLib](https://alonsoaliaga.com/AlonsoLib) since 0.3-BETA)
 - Send json message to all players. Format: `[JSON_BROADCAST]theJSONmessage`\
 You can create the json message using [this generator](https://minecraft.tools/en/json_text.php?json=<font%20color%3D"%23ffaa00"><strong>MAKE%20YOUR%20JSON%20MESSAGE%20HERE!<%2Fstrong><%2Ffont><br%20%2F><span%20style%3D"color%3A%23FFFF55"><strong>BY%20ALONSOALIAGA<%2Fstrong><%2Fspan>).\
 **Example:** `[JSON_BROADCAST]{"text":"Made by AlonsoAliaga!","bold":true,"color":"dark_purple"}`
-### [JSON_WORLD_BROADCAST]
+### [JSON_WORLD_BROADCAST] (🔰 Requires [AlonsoLib](https://alonsoaliaga.com/AlonsoLib) since 0.3-BETA)
 - Send json message to all players in player's world. Format: `[JSON_WORLD_BROADCAST]theJSONmessage`\
 You can create the json message using [this generator](https://minecraft.tools/en/json_text.php?json=<font%20color%3D"%23ffaa00"><strong>MAKE%20YOUR%20JSON%20MESSAGE%20HERE!<%2Fstrong><%2Ffont><br%20%2F><span%20style%3D"color%3A%23FFFF55"><strong>BY%20ALONSOALIAGA<%2Fstrong><%2Fspan>).\
 **Example:** `[JSON_WORLD_BROADCAST]{"text":"Made by AlonsoAliaga!","bold":true,"color":"dark_purple"}`
+### [MINI_MESSAGE] (🔰 Requires [AlonsoLib](https://alonsoaliaga.com/AlonsoLib)) (🔰 Available since 0.3-BETA)
+- Send a mini message directly to the player.
+Create messages with this format [on this site](https://alonsoaliaga.com/adventure-viewer).\
+**Example:** `[MINI_MESSAAGE] <rainbow>Hello, this is a rainbow message!`
+### [MINI_MESSAGE_BROADCAST] (🔰 Requires [AlonsoLib](https://alonsoaliaga.com/AlonsoLib)) (🔰 Available since 0.3-BETA)
+- Broadcast a mini message for all online players.
+Create messages with this format [on this site](https://alonsoaliaga.com/adventure-viewer).\
+**Example:** `[MINI_MESSAAGE] <rainbow>Hello, this is a rainbow message!`
+### [MINI_MESSAGE_WORLD_BROADCAST] (🔰 Requires [AlonsoLib](https://alonsoaliaga.com/AlonsoLib)) (🔰 Available since 0.3-BETA)
+- Broadcast a mini message for all players in player world.\
+Create messages with this format [on this site](https://alonsoaliaga.com/adventure-viewer).\
+**Example:** `[MINI_MESSAAGE] <rainbow>Hello, this is a rainbow message!`
 ### [BUNGEE_PLAYER_CHAT]
 - Make player chat in bungeecord level. Format: `[BUNGEE_PLAYER_CHAT]message`\
 :warning: Requires [AlonsoBungee](https://alonsoaliaga.com/AlonsoBungee) installed in bungeecord server! :warning:\
